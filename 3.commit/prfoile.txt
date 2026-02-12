@@ -1,2 +1,2 @@
-email :
-gitID :
+email : dk01147@gmail.com
+gitID : Dkor-1
